@@ -1,0 +1,21 @@
+project_id,client_name,project_type,team_name,quotation_value,actual_cost,revisions,planned_days,actual_days
+1,Sharma,2BHK,Sharma Team,850000,680000,1,45,48
+2,Priya,Kitchen,Prasad Team,350000,310000,4,20,25
+3,Verma,Office,Sharma Team,1200000,950000,2,60,75
+4,Anita,Villa,Prasad Team,2500000,2000000,0,90,92
+5,Rahul,2BHK,Sharma Team,900000,780000,3,45,58
+6,Meena,Kitchen,Prasad Team,400000,350000,2,22,24
+7,Karan,Office,Prasad Team,1100000,880000,1,55,58
+8,Divya,3BHK,Sharma Team,1500000,1250000,5,70,90
+9,Arjun,Kitchen,Sharma Team,320000,285000,3,18,28
+10,Sneha,2BHK,Prasad Team,820000,650000,0,40,42
+11,Vikram,Villa,Sharma Team,2800000,2400000,4,100,115
+12,Pooja,Office,Prasad Team,950000,760000,1,50,52
+13,Nithin,Kitchen,Sharma Team,380000,335000,2,20,27
+14,Lakshmi,3BHK,Prasad Team,1400000,1100000,1,65,68
+15,Aditya,2BHK,Sharma Team,880000,740000,3,48,60
+16,Kavya,Kitchen,Prasad Team,360000,315000,4,19,26
+17,Manish,Office,Sharma Team,1050000,900000,2,58,70
+18,Ritu,Villa,Prasad Team,2600000,2100000,1,95,98
+19,Suresh,3BHK,Sharma Team,1350000,1150000,3,68,80
+20,Geeta,2BHK,Prasad Team,860000,690000,0,42,45
