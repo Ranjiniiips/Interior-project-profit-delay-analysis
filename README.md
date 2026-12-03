@@ -22,7 +22,7 @@ Analyzed 20 interior projects to find why profit drops and why projects get dela
 - `dashboard.png` - Power BI dashboard screenshot
 
 ## Dashboard
-![Dashboard](dashboard.png)
+![Dashboard](Screenshot 2026-12-03 131447.png)
 
 ## Business Recommendation
 - Limit free revisions to 2 per project
